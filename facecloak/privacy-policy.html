@@ -22,7 +22,7 @@ code{background:#f3f3f6;padding:1px 4px;border-radius:3px;word-break:break-all}
 <body>
 <main>
 <h1>FaceCloak Privacy Policy</h1>
-<p><strong>Effective date:</strong> December 17, 2026</p>
+<p><strong>Effective date:</strong> December 26, 2026</p>
 <p>FaceCloak (the "App") is an Android app that helps you hide faces in your photos. It is published by <strong>MochiGames Studio</strong> ("we", "us", "our"). The App's package name is <code>com.mochi.app.blurface</code>.</p>
 <p>This policy explains what the App does with your information, what third-party services in the App collect, and what choices you have. If anything here is unclear, write to us at <strong><a href="mailto:mochigames.coltd@gmail.com">mochigames.coltd@gmail.com</a></strong>.</p>
 <h2>1. The short version</h2>
@@ -31,48 +31,59 @@ code{background:#f3f3f6;padding:1px 4px;border-radius:3px;word-break:break-all}
 <li><strong>Saved copies contain no original EXIF or GPS metadata.</strong> The App creates a new JPEG without camera details or embedded thumbnails. Your original stays unchanged.</li>
 <li><strong>You do not need an account.</strong> We do not run an app server or ask for your name, email or phone number in the App.</li>
 <li><strong>You may see ads.</strong> Google services collect technical and usage data and handle purchases. AdMob may share data with advertising partners. Sections 4–7 explain what they collect and how to manage your choices.</li>
+<li><strong>We measure how the App is used in some regions.</strong> Where Google reports that no consent form is required, Google Analytics for Firebase starts automatically. See section 5.</li>
 </ul>
 <h2>2. Who is responsible for your data</h2>
 <p>MochiGames Studio, based in Vietnam, publishes the App. We have not appointed a representative in the EU or the UK.</p>
-<p>Google processes information through the services described in section 4. We can view reports about ads and purchases in Google’s consoles. Section 7 explains how other advertising providers may be involved.</p>
+<p>Google processes information through the services described in section 4. We can view reports about ads, purchases and usage in Google’s consoles, and crash and freeze rates in Android vitals in Google Play Console (section 4). Section 7 explains how other advertising providers may be involved.</p>
 <h2>3. Your photos</h2>
 <ul>
-<li>You choose a photo with the Android system photo picker. On a device without the photo picker, the App uses the system document picker instead. The App does not ask for permission to read your photo library or storage.</li>
-<li>Face detection runs on your device using Google ML Kit's bundled model. Your photo is not sent anywhere for detection.</li>
+<li>You choose one or more photos with the Android system photo picker. On a device without the photo picker, the App uses the system document picker instead. The App does not ask for permission to read your photo library or storage.</li>
+<li>Face detection runs on your device using Google ML Kit's bundled model. Your photo stays on your device during detection.</li>
 <li>While you edit, the App keeps a working copy in its private cache. It may keep that copy to restore an interrupted session. It removes the copy when you end or cancel the session and clears unused copies on startup.</li>
 <li>When you tap Save, the App writes a new JPEG into your photo library. The effect is applied to the pixels of that file. The App removes the original EXIF and GPS metadata, camera and device details, and embedded thumbnails. The new file is named from the save time, not from your original file name.</li>
 <li>When you tap Share, the App hands the saved file to the Android share sheet. What happens next depends on the app you choose. That app's own privacy policy applies.</li>
 </ul>
 <p>We cannot see, store or recover your photos.</p>
-<p>Under the <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a>, the input photo and detection results stay on your device. ML Kit may send Google usage and diagnostic data, including the size of the input and output (section 4).</p>
+<p>Face detection runs on your device. Your photo and the positions of faces are not sent to Google. Under the <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms</a>, ML Kit does send Google usage and diagnostic data. This includes the size of the image given to face detection, how long detection took, how much memory the image uses, an identifier for this installation of the App, and a number that may match how many faces were found. It does not include the photo itself, where faces are, or file names (section 4).</p>
 <h2>4. Information collected by services in the App</h2>
-<p>The App uses these Google services. The consent process in section 5 applies to advertising. The App does not use Firebase Analytics or Firebase Crashlytics in version 1.0.</p>
+<p>Google services support ads, purchases, on-device detection and app measurement. Section 5 explains when we send usage reports.</p>
 <table>
 <thead><tr><th>Service</th><th>What it does in the App</th><th>Data it may collect</th><th>Where to read more</th></tr></thead>
 <tbody>
-<tr><td><strong>Google AdMob</strong> (Google Mobile Ads SDK)</td><td>Unless you own a package that removes ads, you may see a native ad on the result screen or an interstitial ad when leaving it after saving. Rewarded ads are always optional. You can watch one to try batch editing or stickers if you haven’t unlocked that feature.</td><td>IP address and approximate location, device and OS details, app version, Advertising ID, App Set ID and identifiers linked to signed-in accounts where applicable. App launches, taps, ad impressions, video views, crash logs, launch times, freezes and energy use.</td><td><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a></td></tr>
-<tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>Shows the consent form where required and stores your choice</td><td>Consent status and choices, app information and network details needed to request a form</td><td><a href="https://developers.google.com/admob/android/privacy">Google UMP</a></td></tr>
-<tr><td><strong>Google Play Billing</strong></td><td>Processes and restores four one-time, non-consumable purchases (section 5)</td><td>Google Play processes payment and holds your purchase record. The App receives your purchase status from Google Play and stores it on your device. We do not receive your payment card details</td><td><a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
-<tr><td><strong>Google ML Kit</strong> (face detection)</td><td>Finds faces on your device and reports usage and performance</td><td>Device model, OS, app package and version, installation ID, feature version, event type (such as detection), processing time, error codes, image format and resolution, input and output sizes</td><td><a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a></td></tr>
+<tr><td><strong>Google AdMob</strong> (Google Mobile Ads SDK)</td><td>Unless you own a package that removes ads, you may see a native ad on the single-photo result screen or a full-screen interstitial when you choose “Blur another” on that screen. Only one of these can appear per save. Rewarded ads are always optional. You can watch one to try batch editing or stickers if you haven’t unlocked that feature. The App may ask Google for ads soon after you open it and while you use it, including while a photo is open, so ads are ready when needed. A request can happen even if no ad is shown, and even if you own a package that removes ads, as long as rewarded ads are still available to you. The App does not add your photos, file names or face positions to these requests. Some parts of an ad request are encoded by Google's SDK, and we cannot read them.</td><td>IP address and approximate location, device and OS details, screen size, memory, language, country, mobile carrier, network type, app version, Advertising ID, App Set ID, Publisher first-party ID and identifiers linked to signed-in accounts where applicable. App launches, taps, ad impressions, video views, crash logs, launch times, freezes and energy use.</td><td><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a></td></tr>
+<tr><td><strong>Google User Messaging Platform (UMP)</strong></td><td>Shows the consent form where required and stores your choice</td><td>Consent status and choices, app name, package and version, device model, Android version, language, screen size, and network details needed to request a form</td><td><a href="https://developers.google.com/admob/android/privacy">Google UMP</a></td></tr>
+<tr><td><strong>Google Play Billing</strong></td><td>Processes and restores four one-time, non-consumable purchases (section 5)</td><td>Google Play processes payment and holds your purchase record. The App receives your purchase status from Google Play and stores it on your device. We do not receive your payment card details. The billing library also sends Google diagnostic data, such as device details, language, country and network details, and error messages, when the App opens, even if you do not buy anything</td><td><a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+<tr><td><strong>Google ML Kit</strong> (face detection)</td><td>Finds faces on your device and reports usage and performance</td><td>Device model, OS, app package and version, installation ID, feature version, event type (such as detection), processing time, error codes, image format and resolution, the size of the image given to detection, memory used by the image, language, country, time zone, network type, mobile network code, and a number that may match how many faces were found (not their position)</td><td><a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a></td></tr>
+<tr><td><strong>Google Analytics for Firebase</strong></td><td>Helps us understand which features people use and where editing fails</td><td>App instance ID, Firebase installation ID, install source, device and app details, language, and approximate region inferred from IP address. Session activity and events such as first open, app or system update, app removal and clearing app data. How you use features: how a photo was opened, the effect used, whether detected faces were covered, whether you used Undo, saving results and watermark choices, grouped numbers of faces, drawn areas, stickers and photos in a batch, detection time range, whether a photo may contain more faces than the App can handle, whether you edited photos in a batch, whether you opened the share sheet, Settings or a purchase screen, trial results, ads shown or tapped, ad format and ad loading errors, package selected, purchase or restore outcome, and error codes. In these Analytics reports, numbers of faces are sent only as 0, 1 or a range such as 2–5. It does not include face positions, photos, file names or the app you share to.</td><td><a href="https://support.google.com/analytics/answer/11593727">Analytics data</a></td></tr>
 </tbody>
 </table>
+<p>The App does not send its own crash or freeze reports. Google Play reports crash and freeze rates to us (Android vitals), based on data from devices whose users chose to share diagnostics with Google. The App does not send this data. Google's ads SDK may collect crash logs and freeze data as described in the table above.</p>
 <p>Google describes how it uses information from apps that use its services at <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
-<p>The App does not upload photos, face coordinates, file names, paths, content URIs, EXIF or GPS data, or the names of share destinations to these services. Purchase tokens are used for Google Play billing and are not sent to advertising services.</p>
+<p>The App does not upload photos, face coordinates, file names, paths, content URIs, EXIF or GPS data, or the names of share destinations to these services. Face detection reports may say how many faces were found, but not where they are. Purchase tokens are used for Google Play billing and are not sent to advertising services.</p>
 <h3>Permissions the App uses</h3>
 <ul>
 <li><strong>Network access</strong>, so that ads, consent forms, diagnostics and purchases can work.</li>
 <li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>), used by AdMob for advertising.</li>
 <li><strong>Billing</strong> (<code>com.android.vending.BILLING</code>), for purchases and restores.</li>
+<li><strong>Android advertising services</strong> (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>), added by Google's ads SDK. On devices that support them, they can be used to select ads based on interests and to measure ads.</li>
+<li><strong>Install referrer</strong>, added by Google Analytics for Firebase, to learn where the App was installed from.</li>
+<li><strong>Background work</strong> (wake lock and foreground service), added by Google libraries for short tasks such as sending queued reports.</li>
 </ul>
 <p>The App does not request access to your photo library, storage, camera, microphone, contacts or location.</p>
 <h3>Data stored on your device</h3>
-<p>The App stores your purchase status, ad frequency counters and editing session data on your device. The App disables Android cloud backup. Some devices may still allow direct transfers to another device. Clearing app data or uninstalling the App removes its private data from that device.</p>
+<p>The App stores your purchase status, ad frequency counters, trial limits, consent choices and editing session data on your device. The App disables Android cloud backup. Some devices may still allow direct transfers to another device. Clearing app data or uninstalling the App removes the App's own private files from that device. It does not remove data already sent to Google. Google Play services may also keep identifiers on your device, such as an Analytics app instance ID.</p>
 <h2>5. Consent and your choices</h2>
 <p><strong>Consent form (EEA, UK and Switzerland).</strong> If you are in the European Economic Area, the United Kingdom or Switzerland, Google’s User Messaging Platform asks for your choices before the App requests ads when a new choice is needed. You can accept, decline, or manage options. You can still choose, edit, save and share photos if you decline.</p>
 <ul>
-<li>If you decline personalised ads, you may still see ads, but they are not personalised.</li>
+<li>If you decline personalised ads, you may still see ads, but they are not personalised. Some providers may still rely on legitimate interest. You can object to this under Manage options in the form.</li>
 </ul>
-<p><strong>Changing your mind.</strong> Where a consent form applies, open <strong>Settings &gt; Privacy options</strong> in the App to review or withdraw consent. The entry appears only in regions where Google's consent framework requires it. Your new choices apply to the next ad request.</p>
+<p>The consent form covers advertising. It does not turn off the diagnostic data that Google ML Kit and the Google Play Billing library send, which is described in section 4. The App has no separate switch for that data.</p>
+<p>We use Firebase Analytics only when Google's consent service says your region does not require a form. Measurement can start automatically there. There is no separate analytics switch. We disable Advertising ID collection in Firebase Analytics.</p>
+<p>When Google says a form is required, we do not use Firebase Analytics to measure your activity, even if you agree to ads. If you travel, the App may rely on the last saved result until it gets an update. This can last for the whole session if you are offline.</p>
+<p>If the result is unknown, we pause measurement.</p>
+<p>Data recorded while measurement was allowed may reach Google later, even after you withdraw consent or close the App. This includes earlier activity, app identifiers, device details, language and summaries added when events are grouped for delivery. Google may also receive a request for settings. Changing your choices does not erase data already sent.</p>
+<p><strong>Changing your mind.</strong> Where a consent form applies, open <strong>Settings &gt; Privacy options</strong> in the App to review or withdraw consent. The entry appears only in regions where Google's consent framework requires it. Your new choices apply to future ad requests.</p>
 <p><strong>Other regions.</strong> Where Google’s consent platform reports that no form is required, the App may show ads by default. Personalisation depends on your settings and applicable restrictions. You can also do the following.</p>
 <ul>
 <li>Reset or delete your Advertising ID, or opt out of ads personalisation, in your Android settings (location varies by device, usually under Settings &gt; Privacy or Google &gt; Ads).</li>
@@ -82,21 +93,23 @@ code{background:#f3f3f6;padding:1px 4px;border-radius:3px;word-break:break-all}
 <p><strong>Purchases.</strong> Google Play offers four one-time purchases for this App. Each unlocks features you can keep using without buying them again.</p>
 <ul>
 <li>Remove native and interstitial ads and the watermark (<code>no_ads_watermark</code>)</li>
-<li>Batch editing (<code>batch</code>)</li>
-<li>Stickers (<code>sticker</code>)</li>
+<li>Unlimited batches of up to 10 photos each (<code>batch</code>)</li>
+<li>All decorative stickers (<code>sticker</code>)</li>
 <li>Unlock batch editing and stickers and remove native ads, interstitial ads and the watermark (<code>all_in</code>)</li>
 </ul>
 <p>You can combine purchases. Only <code>no_ads_watermark</code> and <code>all_in</code> remove native ads, interstitial ads and the watermark. With <code>no_ads_watermark</code>, you can still choose to watch a rewarded ad to try batch editing or stickers if you haven’t purchased that feature.</p>
+<p>To try a locked feature, choose a rewarded ad when available. Complete it to edit one batch of 2–5 photos during the current app session or use decorative stickers on the current photo until you save or exit. You can earn up to three trials a day across both features. A trial does not remove the FaceCloak · Mochi watermark.</p>
+<p>Use Restore purchase in Settings with the same Google Play account to recover your active purchases. Pending purchases unlock features only after Google Play confirms payment.</p>
 <p>The App still checks whether a privacy form is required after a purchase.</p>
 <h2>6. How we use information</h2>
 <ul>
-<li>AdMob collects and shares data to serve ads, analyse usage and prevent fraud. It may use the Advertising ID to personalise and measure ads where permitted.</li>
+<li>AdMob collects and shares data to serve ads, analyse usage and prevent fraud. It may use the Advertising ID to personalise and measure ads where permitted. AdMob may also use the Publisher first-party ID to personalise ads where permitted.</li>
 <li>AdMob may collect the <strong>App Set ID</strong> for analytics and fraud prevention. We follow the <a href="https://support.google.com/googleplay/android-developer/answer/10144311">Google Play App Set ID rules</a>. We do not use this ID to personalise or measure ads. For advertising, we never link it to Android identifiers, personal data or sensitive information.</li>
-<li>Google uses ML Kit metrics to analyse feature usage and diagnose performance issues and errors.</li>
+<li>Google uses ML Kit metrics to analyse feature usage and diagnose performance issues and errors. Google also uses these metrics to detect misuse or abuse.</li>
 <li>We use purchase status to unlock and restore the features you bought through Google Play.</li>
-<li>We use your consent choices to respect your preferences and meet legal obligations.</li>
+<li>We use activity reports to improve editing. We use Android vitals rates to find stability problems. We use your consent choices to respect your preferences and meet legal obligations.</li>
 </ul>
-<p><strong>Legal bases.</strong> Where required, we ask for consent to use advertising identifiers and personalise ads.</p>
+<p><strong>Legal bases.</strong> Where Google's consent service says a form is required, we ask for your choices before the App requests ads. For other processing described in this policy, we rely on the legal grounds that apply in your region. Contact us to ask which ground applies to you.</p>
 <h2>7. Sharing</h2>
 <p>We do not receive your photos. You choose whether to share a saved copy (section 3). Google services receive the data described in section 4 directly from the App. We may disclose information if required by law.</p>
 <p>The App does not use AdMob mediation to connect other ad networks. Other ad technology providers may still receive device identifiers and ad interactions to personalise or measure ads. This depends on our AdMob settings and your choices. The App Set ID restrictions in section 6 apply.</p>
@@ -106,21 +119,23 @@ code{background:#f3f3f6;padding:1px 4px;border-radius:3px;word-break:break-all}
 <li><strong>Working copies</strong> may remain in the cache while a session can be restored. Saving a JPEG does not itself end the session. See section 3 for when the App deletes working copies.</li>
 <li><strong>Other private app data</strong> can remain until you clear app data or uninstall the App.</li>
 <li><strong>Saved photos:</strong> they are yours. They stay in your photo library until you delete them.</li>
+<li><strong>Google Analytics for Firebase:</strong> we set user-level and event-level data to be deleted after two months. The period for user-level data may restart each time you use the App. Aggregate reports may be kept longer.</li>
 <li><strong>Advertising partners</strong> set their own retention periods. See their policies through the partner list in section 7.</li>
 <li><strong>AdMob and other Google services:</strong> retained under Google's policies. See the links in section 4.</li>
 </ul>
 <h2>9. Your rights</h2>
 <p><strong>If you are in the EEA, UK or Switzerland</strong>, you have rights under applicable privacy laws, including the rights to access, correct, erase, restrict or object to processing of your personal data, to data portability, to withdraw consent at any time, and to complain to your data protection authority.</p>
-<p>To request access or deletion, email <strong><a href="mailto:mochigames.coltd@gmail.com">mochigames.coltd@gmail.com</a></strong> and describe the data you mean. Please do not send photos or payment details. The App has no user accounts, so we may be unable to match device data to your email. We will explain what we can identify and how to contact Google about records it controls. Clearing app data does not delete saved photos or Google Play purchase records.</p>
+<p>To request access or deletion, email <strong><a href="mailto:mochigames.coltd@gmail.com">mochigames.coltd@gmail.com</a></strong> and describe the data you mean. Please do not send photos or payment details. The App has no user accounts, so we may be unable to match device data to your email. We will explain what we can identify and how to contact Google about records it controls. Clearing app data does not delete saved photos, Google Play purchase records, data already sent to Google, or identifiers kept by Google Play services.</p>
 <p><strong>If you live in a US state with a privacy law</strong>, such as California, you may have rights to know, delete, correct and opt out of the sale or sharing of personal information for advertising. We do not run our own in-app mechanism for these rights. You can use your device's ad settings and Google's ad settings in section 5, or email us.</p>
+<p><strong>If you live elsewhere</strong>, your local law may give you similar rights. Email us and we will respond as that law requires.</p>
 <h2>10. Children</h2>
 <p>The App is not directed to children. We do not knowingly collect personal information from children under 13, or under the minimum age set by the law of your country (up to 16 in parts of the EEA). If you believe a child has used the App and you want us to act, contact us. The App is not part of Google Play's Families program.</p>
 <h2>11. Security</h2>
-<p>Photos are processed on your device and shared only at your request. Data sent to Google services travels over encrypted connections (HTTPS) managed by those services. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
+<p>Photos are processed on your device and shared only at your request. The App is configured to block unencrypted network connections. Google states that its ads, ML Kit and Firebase services encrypt data in transit. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
 <h2>12. International data transfers</h2>
 <p>Google services process data in the United States and in other countries where Google operates, which may be different from your country. Google relies on transfer mechanisms described in its own policies, such as standard contractual clauses and, where available, the EU-US Data Privacy Framework. See <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Other advertising providers may also process data abroad as described in their policies (section 7).</p>
 <h2>13. Changes to this policy</h2>
-<p>We may update this policy, for example when we add or remove a service. The latest version is always at this page, with its effective date at the top. If a change is significant, we will say so in the App or in the Google Play listing before it takes effect where the law requires it.</p>
+<p>We may update this policy, for example when we add or remove a service. The latest version is always at this page, with its effective date at the top. If a change is significant, we will give notice in a way the law requires, for example in the Google Play listing or in the App.</p>
 <h2>14. Contact</h2>
 <p><strong>MochiGames Studio, Vietnam</strong></p>
 <p>Email: <strong><a href="mailto:mochigames.coltd@gmail.com">mochigames.coltd@gmail.com</a></strong></p>
